@@ -1,160 +1,173 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Vice City Player Dossier and Stats">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="GTA V Los Santos Player Dossier and Stats">
   
   <defs>
     <linearGradient id="dossier-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080416"/>
-      <stop offset="52%" stop-color="#13082e"/>
-      <stop offset="100%" stop-color="#220a3d"/>
+      <stop offset="0%" stop-color="#090c10"/>
+      <stop offset="55%" stop-color="#11161f"/>
+      <stop offset="100%" stop-color="#18202c"/>
     </linearGradient>
-    <linearGradient id="dossier-vc-pink" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ff85c1"/>
-      <stop offset="50%" stop-color="#ff4da6"/>
-      <stop offset="100%" stop-color="#ff2a85"/>
+    <linearGradient id="dossier-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="48%" stop-color="#162133"/>
+      <stop offset="82%" stop-color="#2c3545"/>
+      <stop offset="100%" stop-color="#3f3a34"/>
     </linearGradient>
-    <linearGradient id="dossier-vc-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8cfaff"/>
-      <stop offset="50%" stop-color="#00f0ff"/>
-      <stop offset="100%" stop-color="#00b8d4"/>
+    <linearGradient id="dossier-v-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8be374"/>
+      <stop offset="50%" stop-color="#56b449"/>
+      <stop offset="100%" stop-color="#2d7a2b"/>
     </linearGradient>
-    <linearGradient id="dossier-vc-sun" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffe66d"/>
-      <stop offset="48%" stop-color="#ff9e2c"/>
-      <stop offset="100%" stop-color="#ff4da6"/>
+    <linearGradient id="dossier-heist-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5c451"/>
+      <stop offset="50%" stop-color="#ffe082"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
     </linearGradient>
-    <linearGradient id="dossier-pink-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff4da6"/>
-      <stop offset="50%" stop-color="#b388ff"/>
-      <stop offset="100%" stop-color="#00f0ff"/>
+    <linearGradient id="dossier-hud-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56b449"/>
+      <stop offset="50%" stop-color="#5eb5f7"/>
+      <stop offset="100%" stop-color="#f5c451"/>
     </linearGradient>
     <linearGradient id="dossier-card" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0e0624" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#190936" stop-opacity="0.95"/>
-    </linearGradient>
-    <linearGradient id="dossier-bar-pink" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff2a85"/>
-      <stop offset="100%" stop-color="#ff85c1"/>
-    </linearGradient>
-    <linearGradient id="dossier-bar-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00b8d4"/>
-      <stop offset="100%" stop-color="#64ffda"/>
-    </linearGradient>
-    <linearGradient id="dossier-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff9e2c"/>
-      <stop offset="100%" stop-color="#ffe66d"/>
-    </linearGradient>
-    <linearGradient id="dossier-bar-violet" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9d4edd"/>
-      <stop offset="100%" stop-color="#ff4da6"/>
+      <stop offset="0%" stop-color="#0e131a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#151c26" stop-opacity="0.95"/>
     </linearGradient>
     <linearGradient id="dossier-bar-green" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38b000"/>
-      <stop offset="100%" stop-color="#70e000"/>
+      <stop offset="0%" stop-color="#3f9a37"/>
+      <stop offset="100%" stop-color="#7ce06e"/>
     </linearGradient>
-    <pattern id="dossier-scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="#ffffff" fill-opacity="0.025"/>
-    </pattern>
-    <pattern id="dossier-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00f0ff" stroke-opacity="0.06" stroke-width="1"/>
+    <linearGradient id="dossier-bar-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2b82c9"/>
+      <stop offset="100%" stop-color="#6cc4ff"/>
+    </linearGradient>
+    <linearGradient id="dossier-bar-orange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="dossier-bar-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="dossier-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="dossier-bar-red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+    <pattern id="dossier-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
     <filter id="dossier-hard-shadow" x="-10%" y="-10%" width="125%" height="125%">
-      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#06020e" flood-opacity="0.98"/>
+      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#040608" flood-opacity="0.98"/>
     </filter>
   </defs>
-  <rect x="8" y="8" width="1184" height="424" rx="16" fill="url(#dossier-bg)" stroke="url(#dossier-pink-cyan)" stroke-width="2"/>
-  <rect x="8" y="8" width="1184" height="424" rx="16" fill="url(#dossier-scan)"/>
+  <rect x="8" y="8" width="1184" height="424" rx="14" fill="url(#dossier-bg)" stroke="url(#dossier-hud-line)" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="424" rx="14" fill="url(#dossier-grid)"/>
 
   <!-- Header -->
   <g transform="translate(30, 26)">
-    <rect x="0" y="0" width="1140" height="46" rx="8" fill="#0b041c" stroke="#ff4da6" stroke-opacity="0.6" stroke-width="1.2"/>
-    <rect x="12" y="10" width="76" height="26" rx="5" fill="#ff4da6"/>
-    <text x="50" y="27.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="800" font-size="12" fill="#080416">[STATS]</text>
-    <text x="102" y="30" font-family="Impact, 'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="24" letter-spacing="1.6" fill="url(#dossier-vc-pink)">CHARACTER DOSSIER  //  VICE CITY DETAILS &amp; STATS</text>
-    <text x="1122" y="28" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#00f0ff">CRIMINAL RATING: KINGPIN · 3 YRS</text>
+    <rect x="0" y="0" width="1140" height="46" rx="6" fill="#0d1118" stroke="#56b449" stroke-opacity="0.6" stroke-width="1.2"/>
+    <rect x="12" y="10" width="76" height="26" rx="4" fill="#56b449"/>
+    <text x="50" y="27.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="800" font-size="12" fill="#090c10">[STATS]</text>
+    <text x="102" y="30" font-family="Impact, 'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="24" letter-spacing="1.4" fill="#f8fafc">CHARACTER DOSSIER  <tspan fill="#56b449">//</tspan>  LOS SANTOS PROFILE &amp; STATS</text>
+    <text x="1122" y="28" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#f5c451">CREW RANK: KINGPIN · LVL 300</text>
   </g>
 
   <!-- Left Card: Player Details -->
-  <rect x="30" y="90" width="572" height="320" rx="10" fill="url(#dossier-card)" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="30" y="90" width="572" height="320" rx="8" fill="url(#dossier-card)" stroke="#334155" stroke-width="1.4"/>
   
-  <path d="M 30 104 L 30 90 L 44 90" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
-  <path d="M 588 90 L 602 90 L 602 104" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
-  <path d="M 30 396 L 30 410 L 44 410" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
-  <path d="M 588 410 L 602 410 L 602 396" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
+  <path d="M 30 104 L 30 90 L 44 90" fill="none" stroke="#56b449" stroke-width="2.2"/>
+  <path d="M 588 90 L 602 90 L 602 104" fill="none" stroke="#56b449" stroke-width="2.2"/>
+  <path d="M 30 396 L 30 410 L 44 410" fill="none" stroke="#56b449" stroke-width="2.2"/>
+  <path d="M 588 410 L 602 410 L 602 396" fill="none" stroke="#56b449" stroke-width="2.2"/>
   <g transform="translate(48, 104)">
-    <circle cx="14" cy="14" r="13" fill="#180a36" stroke="#ffe66d" stroke-width="1.5"/>
-    <ellipse cx="14" cy="15.5" rx="11" ry="3.2" fill="#ffe66d"/>
-    <path d="M 7 15 C 7 8, 21 8, 21 15 Z" fill="#ffe66d"/>
-    <rect x="7" y="13" width="14" height="2.2" fill="#ff4da6"/>
-    <text x="38" y="19" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="13" letter-spacing="1.2" fill="#00f0ff">PLAYER DETAILS  ·  TOMMY VERCETTI EDITION</text>
+    <circle cx="14" cy="14" r="13" fill="#161e29" stroke="#f5c451" stroke-width="1.5"/>
+    <ellipse cx="14" cy="15.5" rx="11" ry="3.2" fill="#f5c451"/>
+    <path d="M 7 15 C 7 8, 21 8, 21 15 Z" fill="#f5c451"/>
+    <rect x="7" y="13" width="14" height="2.2" fill="#dc2626"/>
+    <text x="38" y="19" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="13" letter-spacing="1.2" fill="#7ce06e">PLAYER DETAILS  ·  SINGLEPLAYER &amp; ONLINE</text>
   </g>
   
-    <rect x="44" y="132" width="544" height="30" rx="5" fill="#180a36" fill-opacity="0.78" stroke="#ff4da6" stroke-opacity="0.16"/>
-    <text x="58" y="152" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#b8a9d9">GAMERTAG</text>
-    <text x="196" y="152" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#00f0ff">@Codnameis-LUFFY</text>
-    <rect x="44" y="168" width="544" height="30" rx="5" fill="#180a36" fill-opacity="0.78" stroke="#ff4da6" stroke-opacity="0.16"/>
-    <text x="58" y="188" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#b8a9d9">CLASS / ROLE</text>
-    <text x="196" y="188" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#ffe66d">Software Development Engineer (Full-Stack)</text>
-    <rect x="44" y="204" width="544" height="30" rx="5" fill="#180a36" fill-opacity="0.78" stroke="#ff4da6" stroke-opacity="0.16"/>
-    <text x="58" y="224" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#b8a9d9">DEGREE</text>
-    <text x="196" y="224" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#f8f4ff">B.Tech — Computer Science &amp; Engineering</text>
-    <rect x="44" y="240" width="544" height="30" rx="5" fill="#180a36" fill-opacity="0.78" stroke="#ff4da6" stroke-opacity="0.16"/>
-    <text x="58" y="260" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#b8a9d9">EXPERIENCE</text>
-    <text x="196" y="260" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#55d867">3+ Years Production Engineering</text>
-    <rect x="44" y="276" width="544" height="30" rx="5" fill="#180a36" fill-opacity="0.78" stroke="#ff4da6" stroke-opacity="0.16"/>
-    <text x="58" y="296" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#b8a9d9">SAFEHOUSE</text>
-    <text x="196" y="296" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#f8f4ff">Ocean Beach / India  (Remote &amp; Hybrid)</text>
-    <rect x="44" y="312" width="544" height="30" rx="5" fill="#180a36" fill-opacity="0.78" stroke="#ff4da6" stroke-opacity="0.16"/>
-    <text x="58" y="332" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#b8a9d9">MAIN MISSION</text>
-    <text x="196" y="332" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#ff85c1">Scalable APIs, React UIs &amp; Cloud Systems</text>
-    <rect x="44" y="348" width="544" height="30" rx="5" fill="#180a36" fill-opacity="0.78" stroke="#ff4da6" stroke-opacity="0.16"/>
-    <text x="58" y="368" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#b8a9d9">SPECIAL PERK</text>
-    <text x="196" y="368" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#00f0ff">DSA, Low-Latency Systems &amp; Fast Debug</text>
+    <rect x="44" y="132" width="544" height="30" rx="4" fill="#161e29" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7"/>
+    <text x="58" y="152" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#94a3b8">GAMERTAG</text>
+    <text x="198" y="152" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#7ce06e">@Codnameis-LUFFY</text>
+    <rect x="44" y="168" width="544" height="30" rx="4" fill="#161e29" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7"/>
+    <text x="58" y="188" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#94a3b8">CLASS / ROLE</text>
+    <text x="198" y="188" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#f5c451">Software Development Engineer (Full-Stack)</text>
+    <rect x="44" y="204" width="544" height="30" rx="4" fill="#161e29" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7"/>
+    <text x="58" y="224" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#94a3b8">DEGREE</text>
+    <text x="198" y="224" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#f8fafc">B.Tech — Computer Science &amp; Engineering</text>
+    <rect x="44" y="240" width="544" height="30" rx="4" fill="#161e29" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7"/>
+    <text x="58" y="260" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#94a3b8">EXPERIENCE</text>
+    <text x="198" y="260" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#56b449">3+ Years Production Engineering</text>
+    <rect x="44" y="276" width="544" height="30" rx="4" fill="#161e29" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7"/>
+    <text x="58" y="296" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#94a3b8">SAFEHOUSE</text>
+    <text x="198" y="296" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#f8fafc">Los Santos / India  (Remote &amp; Hybrid)</text>
+    <rect x="44" y="312" width="544" height="30" rx="4" fill="#161e29" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7"/>
+    <text x="58" y="332" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#94a3b8">MAIN HEIST</text>
+    <text x="198" y="332" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#5eb5f7">Scalable APIs, React UIs &amp; Cloud Systems</text>
+    <rect x="44" y="348" width="544" height="30" rx="4" fill="#161e29" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7"/>
+    <text x="58" y="368" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#94a3b8">SPECIAL ABILITY</text>
+    <text x="198" y="368" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#fbbf24">DSA, Low-Latency Systems &amp; Fast Debug</text>
 
-  <!-- Right Card: Vice City Stats + Radar -->
-  <rect x="626" y="90" width="544" height="320" rx="10" fill="url(#dossier-card)" stroke="#ff4da6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <!-- Right Card: GTA V 5-Bar Stats + Rectangular GPS Mini-Map -->
+  <rect x="626" y="90" width="544" height="320" rx="8" fill="url(#dossier-card)" stroke="#334155" stroke-width="1.4"/>
   
-  <path d="M 626 104 L 626 90 L 640 90" fill="none" stroke="#ff4da6" stroke-width="2.5"/>
-  <path d="M 1156 90 L 1170 90 L 1170 104" fill="none" stroke="#ff4da6" stroke-width="2.5"/>
-  <path d="M 626 396 L 626 410 L 640 410" fill="none" stroke="#ff4da6" stroke-width="2.5"/>
-  <path d="M 1156 410 L 1170 410 L 1170 396" fill="none" stroke="#ff4da6" stroke-width="2.5"/>
-  <text x="648" y="122" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="13" letter-spacing="1.2" fill="#ff85c1">VICE STATS  ·  ENGINEERING ATTRIBUTES</text>
+  <path d="M 626 104 L 626 90 L 640 90" fill="none" stroke="#5eb5f7" stroke-width="2.2"/>
+  <path d="M 1156 90 L 1170 90 L 1170 104" fill="none" stroke="#5eb5f7" stroke-width="2.2"/>
+  <path d="M 626 396 L 626 410 L 640 410" fill="none" stroke="#5eb5f7" stroke-width="2.2"/>
+  <path d="M 1156 410 L 1170 410 L 1170 396" fill="none" stroke="#5eb5f7" stroke-width="2.2"/>
+  <text x="648" y="122" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="13" letter-spacing="1.2" fill="#5eb5f7">GTA V ATTRIBUTES  ·  SKILL BARS</text>
   
-    <text x="648" y="150" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f8f4ff">BACKEND &amp; APIS</text>
-    <text x="1002" y="150" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#ff4da6">92%</text>
-    <rect x="648" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="684" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="720" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="756" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="792" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="828" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="864" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="900" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="936" y="156" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="972" y="156" width="30" height="10" rx="2" fill="#210e42" fill-opacity="0.75" stroke="#080416" stroke-width="0.8"/>
-    <text x="648" y="192" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f8f4ff">FRONTEND &amp; REACT</text>
-    <text x="1002" y="192" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#00f0ff">88%</text>
-    <rect x="648" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="684" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="720" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="756" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="792" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="828" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="864" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="900" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="936" y="198" width="30" height="10" rx="2" fill="url(#dossier-bar-cyan)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="972" y="198" width="30" height="10" rx="2" fill="#210e42" fill-opacity="0.75" stroke="#080416" stroke-width="0.8"/>
-    <text x="648" y="234" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f8f4ff">DSA &amp; SYSTEM DESIGN</text>
-    <text x="1002" y="234" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#ffe66d">90%</text>
-    <rect x="648" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="684" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="720" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="756" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="792" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="828" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="864" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="900" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="936" y="240" width="30" height="10" rx="2" fill="url(#dossier-bar-gold)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="972" y="240" width="30" height="10" rx="2" fill="#210e42" fill-opacity="0.75" stroke="#080416" stroke-width="0.8"/>
-    <text x="648" y="276" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f8f4ff">DATABASES &amp; REDIS</text>
-    <text x="1002" y="276" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#d883ff">86%</text>
-    <rect x="648" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="684" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="720" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="756" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="792" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="828" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="864" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="900" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="936" y="282" width="30" height="10" rx="2" fill="url(#dossier-bar-violet)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="972" y="282" width="30" height="10" rx="2" fill="#210e42" fill-opacity="0.75" stroke="#080416" stroke-width="0.8"/>
-    <text x="648" y="318" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f8f4ff">CLOUD, DOCKER &amp; CI/CD</text>
-    <text x="1002" y="318" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#55d867">84%</text>
-    <rect x="648" y="324" width="30" height="10" rx="2" fill="url(#dossier-bar-green)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="684" y="324" width="30" height="10" rx="2" fill="url(#dossier-bar-green)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="720" y="324" width="30" height="10" rx="2" fill="url(#dossier-bar-green)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="756" y="324" width="30" height="10" rx="2" fill="url(#dossier-bar-green)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="792" y="324" width="30" height="10" rx="2" fill="url(#dossier-bar-green)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="828" y="324" width="30" height="10" rx="2" fill="url(#dossier-bar-green)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="864" y="324" width="30" height="10" rx="2" fill="url(#dossier-bar-green)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="900" y="324" width="30" height="10" rx="2" fill="url(#dossier-bar-green)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="936" y="324" width="30" height="10" rx="2" fill="#210e42" fill-opacity="0.75" stroke="#080416" stroke-width="0.8"/><rect x="972" y="324" width="30" height="10" rx="2" fill="#210e42" fill-opacity="0.75" stroke="#080416" stroke-width="0.8"/>
-    <text x="648" y="360" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f8f4ff">TESTING &amp; CODE QUALITY</text>
-    <text x="1002" y="360" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#ff85c1">89%</text>
-    <rect x="648" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="684" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="720" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="756" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="792" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="828" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="864" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="900" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="936" y="366" width="30" height="10" rx="2" fill="url(#dossier-bar-pink)" fill-opacity="0.96" stroke="#080416" stroke-width="0.8"/><rect x="972" y="366" width="30" height="10" rx="2" fill="#210e42" fill-opacity="0.75" stroke="#080416" stroke-width="0.8"/>
+    <text x="648" y="150" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f1f5f9">BACKEND &amp; APIS</text>
+    <text x="997" y="150" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#7ce06e">92%</text>
+    <rect x="648" y="156" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="719" y="156" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="790" y="156" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="861" y="156" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="932" y="156" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/>
+    <text x="648" y="192" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f1f5f9">FRONTEND &amp; REACT</text>
+    <text x="997" y="192" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#5eb5f7">88%</text>
+    <rect x="648" y="198" width="65" height="9" rx="1.5" fill="url(#dossier-bar-blue)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="719" y="198" width="65" height="9" rx="1.5" fill="url(#dossier-bar-blue)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="790" y="198" width="65" height="9" rx="1.5" fill="url(#dossier-bar-blue)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="861" y="198" width="65" height="9" rx="1.5" fill="url(#dossier-bar-blue)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="932" y="198" width="65" height="9" rx="1.5" fill="#1f2937" fill-opacity="0.85" stroke="#090c10" stroke-width="0.8"/>
+    <text x="648" y="234" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f1f5f9">DSA &amp; SYSTEM DESIGN</text>
+    <text x="997" y="234" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#f5c451">90%</text>
+    <rect x="648" y="240" width="65" height="9" rx="1.5" fill="url(#dossier-bar-gold)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="719" y="240" width="65" height="9" rx="1.5" fill="url(#dossier-bar-gold)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="790" y="240" width="65" height="9" rx="1.5" fill="url(#dossier-bar-gold)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="861" y="240" width="65" height="9" rx="1.5" fill="url(#dossier-bar-gold)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="932" y="240" width="65" height="9" rx="1.5" fill="#1f2937" fill-opacity="0.85" stroke="#090c10" stroke-width="0.8"/>
+    <text x="648" y="276" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f1f5f9">DATABASES &amp; REDIS</text>
+    <text x="997" y="276" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#38bdf8">86%</text>
+    <rect x="648" y="282" width="65" height="9" rx="1.5" fill="url(#dossier-bar-cyan)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="719" y="282" width="65" height="9" rx="1.5" fill="url(#dossier-bar-cyan)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="790" y="282" width="65" height="9" rx="1.5" fill="url(#dossier-bar-cyan)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="861" y="282" width="65" height="9" rx="1.5" fill="url(#dossier-bar-cyan)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="932" y="282" width="65" height="9" rx="1.5" fill="#1f2937" fill-opacity="0.85" stroke="#090c10" stroke-width="0.8"/>
+    <text x="648" y="318" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f1f5f9">CLOUD, DOCKER &amp; CI/CD</text>
+    <text x="997" y="318" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#fbbf24">84%</text>
+    <rect x="648" y="324" width="65" height="9" rx="1.5" fill="url(#dossier-bar-orange)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="719" y="324" width="65" height="9" rx="1.5" fill="url(#dossier-bar-orange)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="790" y="324" width="65" height="9" rx="1.5" fill="url(#dossier-bar-orange)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="861" y="324" width="65" height="9" rx="1.5" fill="url(#dossier-bar-orange)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="932" y="324" width="65" height="9" rx="1.5" fill="#1f2937" fill-opacity="0.85" stroke="#090c10" stroke-width="0.8"/>
+    <text x="648" y="360" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" letter-spacing="0.8" fill="#f1f5f9">TESTING &amp; CODE QUALITY</text>
+    <text x="997" y="360" text-anchor="end" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="12" fill="#7ce06e">89%</text>
+    <rect x="648" y="366" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="719" y="366" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="790" y="366" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="861" y="366" width="65" height="9" rx="1.5" fill="url(#dossier-bar-green)" fill-opacity="0.98" stroke="#090c10" stroke-width="0.8"/><rect x="932" y="366" width="65" height="9" rx="1.5" fill="#1f2937" fill-opacity="0.85" stroke="#090c10" stroke-width="0.8"/>
 
-  <!-- Classic Vice City Round Radar + Mission Blips -->
-  <line x1="1022" y1="114" x2="1022" y2="390" stroke="#00f0ff" stroke-opacity="0.22" stroke-width="1"/>
-  <g transform="translate(1094, 200)">
-    <circle cx="0" cy="0" r="46" fill="#070312" stroke="#ff4da6" stroke-width="2.4"/>
-    <circle cx="0" cy="0" r="39" fill="none" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1.2"/>
-    <path d="M -32 -12 L 32 -12 M -16 -36 L -16 36 M 14 -36 L 14 36 M -28 16 L 28 16" stroke="#b388ff" stroke-opacity="0.24" stroke-width="2"/>
-    <!-- Vercetti Estate 'V' Blip & Safehouse Diskette Blip -->
-    <circle cx="-18" cy="-16" r="7" fill="#ff4da6"/>
-    <text x="-18" y="-12.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="800" font-size="9.5" fill="#ffffff">V</text>
-    <rect x="14" y="10" width="11" height="11" rx="2" fill="#00f0ff"/>
-    <polygon points="0,-7 5,5 0,2.5 -5,5" fill="#ffe66d" stroke="#080416" stroke-width="1"/>
-    <rect x="-10" y="-54" width="20" height="14" rx="3" fill="#080416" stroke="#00f0ff" stroke-width="1.2"/>
-    <text x="0" y="-43.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10" fill="#00f0ff">N</text>
-    <text x="0" y="66" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10" letter-spacing="1" fill="#b8a9d9">VICE RADAR</text>
+  <!-- Authentic GTA V Rectangular Mini-Map + 3-Split Health/Armor/Special Bar -->
+  <line x1="1018" y1="114" x2="1018" y2="390" stroke="#334155" stroke-width="1"/>
+  <g transform="translate(1034, 134)">
+    <!-- Mini-map Frame -->
+    <rect x="0" y="0" width="120" height="84" rx="4" fill="#18212b" stroke="#cbd5e1" stroke-width="2"/>
+    <!-- Los Santos Streets -->
+    <path d="M 0 24 L 120 24 M 0 56 L 120 56 M 34 0 L 34 84 M 82 0 L 82 84" stroke="#334155" stroke-width="4"/>
+    <path d="M 14 70 L 60 38 L 106 16" fill="none" stroke="#a855f7" stroke-width="3" stroke-linecap="round"/>
+    <!-- Lester 'L' Heist Blip & Maze Bank 'H' -->
+    <circle cx="96" cy="20" r="7" fill="#56b449"/>
+    <text x="96" y="23.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="800" font-size="9" fill="#090c10">H</text>
+    <circle cx="24" cy="64" r="6" fill="#5eb5f7"/>
+    <text x="24" y="67.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="800" font-size="8.5" fill="#090c10">L</text>
+    <!-- Player Arrow -->
+    <polygon points="60,31 66,44 60,41 54,44" fill="#ffffff" stroke="#090c10" stroke-width="1.2"/>
+    <rect x="50" y="-8" width="20" height="13" rx="2" fill="#090c10" stroke="#94a3b8" stroke-width="1"/>
+    <text x="60" y="2" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="9.5" fill="#f8fafc">N</text>
+
+    <!-- Signature GTA V Three-Split Bar (Health Green | Armor Blue | Special Yellow) -->
+    <rect x="0" y="88" width="58" height="7" rx="1" fill="#56b449"/>
+    <rect x="61" y="88" width="28" height="7" rx="1" fill="#38bdf8"/>
+    <rect x="92" y="88" width="28" height="7" rx="1" fill="#f5c451"/>
+    <text x="60" y="112" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="9.5" letter-spacing="0.8" fill="#94a3b8">LS GPS RADAR</text>
   </g>
-  <rect x="1036" y="294" width="116" height="92" rx="6" fill="#090318" stroke="#ff4da6" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="1094" y="316" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10.5" fill="#ff4da6">HEALTH: 100</text>
-  <text x="1094" y="338" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10.5" fill="#00f0ff">ARMOR: 100</text>
-  <text x="1094" y="360" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10.5" fill="#55d867">CASH: $MAX</text>
-  <text x="1094" y="378" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="9.5" fill="#ffe66d">FLASH FM ON</text>
+
+  <rect x="1034" y="264" width="120" height="122" rx="6" fill="#0a0d12" stroke="#334155" stroke-width="1"/>
+  <text x="1094" y="286" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10.5" fill="#7ce06e">HEALTH: 100%</text>
+  <text x="1094" y="308" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10.5" fill="#5eb5f7">ARMOR: 100%</text>
+  <text x="1094" y="330" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10.5" fill="#f5c451">SPECIAL: MAX</text>
+  <text x="1094" y="352" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="10.5" fill="#fbbf24">STAMINA: 100</text>
+  <text x="1094" y="374" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="9.5" fill="#94a3b8">MENTAL: CALM</text>
 </svg>
