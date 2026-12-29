@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="onepiece">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codnameis-LUFFY // One Piece &amp; GTA V Dual-Theme Profile</title>
+  <style>
+    :root {
+      --bg-a: #05070b;
+      --bg-b: #0b0f17;
+      --panel: rgba(10, 14, 22, 0.92);
+      --border: rgba(255, 209, 102, 0.28);
+      --accent: #ffd166;
+      --accent-2: #e63946;
+      --accent-3: #38bdf8;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --glow-a: rgba(230, 57, 70, 0.14);
+      --glow-b: rgba(56, 189, 248, 0.11);
+    }
+
+    html[data-theme="gta5"] {
+      --bg-a: #070a0e;
+      --bg-b: #101620;
+      --panel: rgba(13, 17, 24, 0.94);
+      --border: rgba(86, 180, 73, 0.34);
+      --accent: #56b449;
+      --accent-2: #5eb5f7;
+      --accent-3: #f5c451;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --glow-a: rgba(86, 180, 73, 0.15);
+      --glow-b: rgba(94, 181, 247, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 14% 12%, var(--glow-a), transparent 40%),
+        radial-gradient(circle at 86% 18%, var(--glow-b), transparent 42%),
+        linear-gradient(160deg, var(--bg-a) 0%, var(--bg-b) 100%);
+      transition: background 0.45s ease;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(6, 8, 12, 0.86);
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.35s ease;
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .switcher {
+      display: inline-flex;
+      align-items: center;
+      background: #06080c;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .switch-btn {
+      appearance: none;
+      border: 0;
+      cursor: pointer;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      background: transparent;
+      transition: all 0.24s ease;
+    }
+
+    .switch-btn:hover { color: #ffffff; }
+
+    .switch-btn.active[data-target="onepiece"] {
+      background: linear-gradient(135deg, #e63946, #ffd166);
+      color: #070a0f;
+      box-shadow: 0 0 18px rgba(255, 209, 102, 0.32);
+    }
+
+    .switch-btn.active[data-target="gta5"] {
+      background: linear-gradient(135deg, #56b449, #5eb5f7);
+      color: #070a0f;
+      box-shadow: 0 0 18px rgba(86, 180, 73, 0.34);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+    }
+
+    .pill-link {
+      color: var(--text);
+      text-decoration: none;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      background: rgba(255, 255, 255, 0.03);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .pill-link:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .kbd-hint {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .kbd {
+      display: inline-block;
+      padding: 1px 6px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 4px;
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 26px 18px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .stage {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .stage.swapping {
+      opacity: 0.25;
+      transform: translateY(4px);
+    }
+
+    .card-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.52);
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .action-row img {
+      height: 36px;
+      width: auto;
+      display: block;
+      transition: transform 0.18s ease;
+    }
+
+    .action-row a:hover img {
+      transform: translateY(-2px);
+    }
+
+    .searchable-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    }
+
+    .searchable-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .searchable-title {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .filter-input {
+      background: #06080c;
+      color: var(--text);
+      border: 1px solid rgba(148, 163, 184, 0.32);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      min-width: 240px;
+      outline: none;
+    }
+
+    .filter-input:focus {
+      border-color: var(--accent);
+    }
+
+    .skill-groups {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
+    }
+
+    .skill-group {
+      background: rgba(6, 8, 12, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .skill-group h4 {
+      margin: 0 0 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--accent-3);
+      letter-spacing: 0.05em;
+    }
+
+    .chip-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: #0d121b;
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      color: #e2e8f0;
+    }
+
+    .chip.hidden { display: none; }
+    .skill-group.hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span id="brand-label">CODNAMEIS-LUFFY // ONE PIECE EDITION</span>
+      </div>
+
+      <div class="switcher" role="tablist" aria-label="Profile Theme Switcher">
+        <button class="switch-btn active" data-target="onepiece" role="tab" aria-selected="true">🏴‍☠️ ONE PIECE</button>
+        <button class="switch-btn" data-target="gta5" role="tab" aria-selected="false">🎮 GTA 5</button>
+      </div>
+
+      <div class="top-actions">
+        <span class="kbd-hint">Press <span class="kbd">T</span> to switch</span>
+        <a id="github-link" class="pill-link" href="https://github.com/Codnameis-LUFFY" target="_blank" rel="noopener">GitHub Profile ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="stage" class="stage">
+      <img id="img-hero" class="card-img" src="./assets/onepiece/01-hero-one-piece.svg" alt="Hero Banner" />
+
+      <div class="action-row">
+        <a href="https://github.com/Codnameis-LUFFY?tab=repositories" target="_blank" rel="noopener">
+          <img id="btn-1" src="./assets/onepiece/btn-logbook.svg" alt="Repositories" />
+        </a>
+        <a href="https://codnameis-luffy.github.io/JustTried/" target="_blank" rel="noopener">
+          <img id="btn-2" src="./assets/onepiece/btn-sunny.svg" alt="Live Demo" />
+        </a>
+        <img id="btn-3" src="./assets/onepiece/btn-bounty.svg" alt="B.Tech 3 Yrs SDE" />
+        <img id="btn-4" src="./assets/onepiece/btn-crew.svg" alt="Theme Edition" />
+      </div>
+
+      <img id="img-dossier" class="card-img" src="./assets/onepiece/02-player-dossier.svg" alt="Details and Stats" />
+      <img id="img-skills" class="card-img" src="./assets/onepiece/03-skills-arsenal.svg" alt="Skills Arsenal" />
+      <img id="img-missions" class="card-img" src="./assets/onepiece/04-mission-log.svg" alt="Mission Log" />
+      <img id="img-footer" class="card-img" src="./assets/onepiece/05-footer-comms.svg" alt="Footer Banner" />
+    </section>
+
+    <section class="searchable-box">
+      <div class="searchable-head">
+        <h3 id="index-title" class="searchable-title">[SEARCHABLE SKILL INDEX // B.TECH · 3 YRS FULL-STACK SDE]</h3>
+        <input id="skill-filter" class="filter-input" type="search" placeholder="Filter 48 skills (e.g. React, AWS, Java)..." aria-label="Filter skills" />
+      </div>
+      <div id="skill-groups" class="skill-groups"></div>
+    </section>
+  </main>
+
+  <script>
+    const THEMES = {
+      onepiece: {
+        brand: "CODNAMEIS-LUFFY // ONE PIECE EDITION",
+        githubHref: "https://github.com/Codnameis-LUFFY",
+        hero: "./assets/onepiece/01-hero-one-piece.svg",
+        btn1: "./assets/onepiece/btn-logbook.svg",
+        btn2: "./assets/onepiece/btn-sunny.svg",
+        btn3: "./assets/onepiece/btn-bounty.svg",
+        btn4: "./assets/onepiece/btn-crew.svg",
+        dossier: "./assets/onepiece/02-player-dossier.svg",
+        skills: "./assets/onepiece/03-skills-arsenal.svg",
+        missions: "./assets/onepiece/04-mission-log.svg",
+        footer: "./assets/onepiece/05-footer-comms.svg"
+      },
+      gta5: {
+        brand: "CODNAMEIS-LUFFY // GTA V LOS SANTOS",
+        githubHref: "https://github.com/Codnameis-LUFFY/Codnameis-LUFFY/blob/main/themes/gta5.md",
+        hero: "./assets/gta5/01-hero-gta5.svg",
+        btn1: "./assets/gta5/btn-safehouse.svg",
+        btn2: "./assets/gta5/btn-arcade.svg",
+        btn3: "./assets/gta5/btn-class.svg",
+        btn4: "./assets/gta5/btn-server.svg",
+        dossier: "./assets/gta5/02-player-dossier.svg",
+        skills: "./assets/gta5/03-skills-arsenal.svg",
+        missions: "./assets/gta5/04-mission-log.svg",
+        footer: "./assets/gta5/05-footer-comms.svg"
+      }
+    };
+
+    const SKILL_GROUPS = [
+      ["Languages", ["Java", "Python", "TypeScript", "JavaScript (ES6+)", "SQL", "C / C++", "HTML5", "CSS3"]],
+      ["Frontend & UI", ["React", "Next.js", "Redux / Zustand", "Tailwind CSS", "Vite", "WebSockets / SSE", "Responsive UI", "Performance"]],
+      ["Backend & APIs", ["Node.js", "Express / NestJS", "FastAPI", "Spring Boot", "REST APIs", "GraphQL / gRPC", "JWT & OAuth2", "Microservices"]],
+      ["Databases & Cache", ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Query Tuning", "Indexing", "Prisma / SQLAlchemy", "ACID & Locks"]],
+      ["Cloud & DevOps", ["AWS (EC2/S3/RDS/Lambda)", "Docker", "Kubernetes", "GitHub Actions", "Kafka / Queues", "Nginx", "Linux / Bash", "Git & GitHub"]],
+      ["CS Core & Testing", ["DSA", "System Design (HLD/LLD)", "OOP & Patterns", "OS & DBMS", "Computer Networks", "Jest / Pytest / JUnit", "Agile & Scrum", "Observability"]]
+    ];
+
+    const stage = document.getElementById("stage");
+    const buttons = document.querySelectorAll(".switch-btn");
+
+    function applyTheme(themeName, updateUrl = true) {
+      const key = THEMES[themeName] ? themeName : "onepiece";
+      const cfg = THEMES[key];
+      stage.classList.add("swapping");
+
+      document.documentElement.setAttribute("data-theme", key);
+      document.getElementById("brand-label").textContent = cfg.brand;
+      document.getElementById("github-link").href = cfg.githubHref;
+
+      buttons.forEach((btn) => {
+        const isActive = btn.dataset.target === key;
+        btn.classList.toggle("active", isActive);
+        btn.setAttribute("aria-selected", String(isActive));
+      });
+
+      setTimeout(() => {
+        document.getElementById("img-hero").src = cfg.hero;
+        document.getElementById("btn-1").src = cfg.btn1;
+        document.getElementById("btn-2").src = cfg.btn2;
+        document.getElementById("btn-3").src = cfg.btn3;
+        document.getElementById("btn-4").src = cfg.btn4;
+        document.getElementById("img-dossier").src = cfg.dossier;
+        document.getElementById("img-skills").src = cfg.skills;
+        document.getElementById("img-missions").src = cfg.missions;
+        document.getElementById("img-footer").src = cfg.footer;
+        stage.classList.remove("swapping");
+      }, 130);
+
+      try { localStorage.setItem("codnameis_luffy_theme", key); } catch (_) {}
+      if (updateUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("theme", key);
+        window.history.replaceState({}, "", url.toString());
+      }
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => applyTheme(btn.dataset.target));
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.target.tagName === "INPUT") return;
+      if (e.key === "t" || e.key === "T") {
+        const cur = document.documentElement.getAttribute("data-theme");
+        applyTheme(cur === "onepiece" ? "gta5" : "onepiece");
+      }
+    });
+
+    const groupsEl = document.getElementById("skill-groups");
+    SKILL_GROUPS.forEach(([title, items]) => {
+      const box = document.createElement("div");
+      box.className = "skill-group";
+      const h = document.createElement("h4");
+      h.textContent = title.toUpperCase();
+      const wrap = document.createElement("div");
+      wrap.className = "chip-wrap";
+      items.forEach((skill) => {
+        const chip = document.createElement("span");
+        chip.className = "chip";
+        chip.textContent = skill;
+        wrap.appendChild(chip);
+      });
+      box.append(h, wrap);
+      groupsEl.appendChild(box);
+    });
+
+    document.getElementById("skill-filter").addEventListener("input", (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      groupsEl.querySelectorAll(".skill-group").forEach((group) => {
+        let visibleCount = 0;
+        group.querySelectorAll(".chip").forEach((chip) => {
+          const match = !q || chip.textContent.toLowerCase().includes(q);
+          chip.classList.toggle("hidden", !match);
+          if (match) visibleCount++;
+        });
+        group.classList.toggle("hidden", visibleCount === 0);
+      });
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const initial = params.get("theme") || (function () {
+      try { return localStorage.getItem("codnameis_luffy_theme"); } catch (_) { return null; }
+    })() || "onepiece";
+    applyTheme(initial, false);
+  </script>
+</body>
+</html>

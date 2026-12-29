@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 38" width="220" height="38" role="img" aria-label="SWITCH TO ONE PIECE">
+  <rect x="1" y="1" width="218" height="36" rx="9" fill="#080b10" stroke="#ffd166" stroke-opacity="0.55" stroke-width="1.3"/>
+  
+  <circle cx="19" cy="19" r="5" fill="none" stroke="#ffd166" stroke-width="1.8"/>
+  <text x="122.0" y="23.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="800" font-size="11.5" letter-spacing="1" fill="#cbd5e1">SWITCH TO ONE PIECE</text>
+</svg>

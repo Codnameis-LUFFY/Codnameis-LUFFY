@@ -17,7 +17,7 @@
       <stop offset="52%" stop-color="#f5c451"/>
       <stop offset="100%" stop-color="#e08e26"/>
     </linearGradient>
-    <linearGradient id="footer-crimson-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="footer-border" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#e63946"/>
       <stop offset="50%" stop-color="#ffd166"/>
       <stop offset="100%" stop-color="#2ec4b6"/>
@@ -57,9 +57,9 @@
       <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#030508" flood-opacity="0.98"/>
     </filter>
   </defs>
-  <rect x="8" y="8" width="1184" height="120" rx="16" fill="url(#footer-bg)" stroke="url(#footer-crimson-gold)" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="120" rx="16" fill="url(#footer-bg)" stroke="url(#footer-border)" stroke-width="2"/>
   <rect x="8" y="8" width="1184" height="120" rx="16" fill="url(#footer-grid)"/>
-  <line x1="28" y1="24" x2="1172" y2="24" stroke="url(#footer-crimson-gold)" stroke-width="1.6" stroke-opacity="0.72"/>
+  <line x1="28" y1="24" x2="1172" y2="24" stroke="url(#footer-border)" stroke-width="1.6" stroke-opacity="0.72"/>
   <text x="600" y="64" text-anchor="middle" font-family="Impact, 'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="26" letter-spacing="1.5" fill="url(#footer-gold)">"AS LONG AS I LIVE, THERE ARE INFINITE CHANCES."</text>
   <text x="600" y="96" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="13" letter-spacing="2" fill="#38bdf8">~ MONKEY D. LUFFY   <tspan fill="#e63946">//</tspan>   CODNAMEIS-LUFFY · STRAW HAT DEV EDITION</text>
 </svg>
