@@ -1,39 +1,39 @@
 <p align="center">
-  <img src="./assets/01-hero-gta5.svg" alt="Codnameis-LUFFY — GTA V Los Santos Developer Hero" width="100%" />
+  <img src="./assets/01-hero-one-piece.svg" alt="Codnameis-LUFFY — One Piece Grand Line Developer Hero" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Codnameis-LUFFY?tab=repositories"><img src="./assets/btn-safehouse.svg" height="36" alt="Safehouse — Repositories" /></a>&nbsp;
-  <a href="https://codnameis-luffy.github.io/JustTried/"><img src="./assets/btn-arcade.svg" height="36" alt="Arcade — Live Demo" /></a>&nbsp;
-  <img src="./assets/btn-class.svg" height="36" alt="Class — B.Tech 3 Yrs SDE" />&nbsp;
-  <img src="./assets/btn-server.svg" height="36" alt="Session — Los Santos Five" />
+  <a href="https://github.com/Codnameis-LUFFY?tab=repositories"><img src="./assets/btn-logbook.svg" height="36" alt="Logbook — Repositories" /></a>&nbsp;
+  <a href="https://codnameis-luffy.github.io/JustTried/"><img src="./assets/btn-sunny.svg" height="36" alt="Thousand Sunny — Live Demo" /></a>&nbsp;
+  <img src="./assets/btn-bounty.svg" height="36" alt="Bounty — B.Tech 3 Yrs SDE" />&nbsp;
+  <img src="./assets/btn-crew.svg" height="36" alt="Crew — Straw Hat Pirates" />
 </p>
 
 <p align="center">
-  <img src="./assets/02-player-dossier.svg" alt="Player Dossier — Los Santos Details and Stats" width="100%" />
+  <img src="./assets/02-player-dossier.svg" alt="Captain Dossier — Straw Hat Details and Haki Stats" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/03-skills-arsenal.svg" alt="Weapon Wheel Skill Arsenal — B.Tech 3-Year SDE Loadout" width="100%" />
+  <img src="./assets/03-skills-arsenal.svg" alt="Devil Fruits and Haki Skill Arsenal — B.Tech 3-Year SDE Loadout" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/04-mission-log.svg" alt="Lester Heist Board — Career and Education" width="100%" />
+  <img src="./assets/04-mission-log.svg" alt="Grand Line Voyage — Arcs and Education" width="100%" />
 </p>
 
 <details>
-  <summary><b>📱 [OPEN iFRUIT PHONE] View Text-Only Los Santos Dossier &amp; Searchable Skill Index (Ctrl+F Friendly)</b></summary>
+  <summary><b>🏴‍☠️ [OPEN LOG BOOK] View Text-Only Captain Dossier &amp; Searchable Skill Index (Ctrl+F Friendly)</b></summary>
 
-### 🌴 Character Details (`Vinewood Hills Safehouse`)
+### 👒 Captain Details (`Thousand Sunny Quarterdeck`)
 | Field | Loadout |
 | :--- | :--- |
-| **Handle / Alias** | `Codnameis-LUFFY` |
+| **Epithet / Alias** | `"Straw Hat" Codnameis-LUFFY` |
 | **Role** | Software Development Engineer (Full-Stack SDE) |
 | **Education** | B.Tech in Computer Science & Engineering |
-| **Experience** | 3+ Years in Production Web, APIs & Cloud Systems |
+| **Voyage Experience** | 3+ Years in Production Web, APIs & Cloud Systems |
 | **Focus Areas** | Scalable Backend Services, Modern React UIs, System Design, Cloud & CI/CD |
 
-### 🔫 Complete B.Tech + 3-Year SDE Skill Matrix (`Ammu-Nation Weapon Wheel`)
+### ⚡ Complete B.Tech + 3-Year SDE Skill Matrix (`Devil Fruits & Haki`)
 - **Languages:** Java, Python, TypeScript, JavaScript (ES6+), SQL, C / C++, HTML5, CSS3
 - **Frontend & UI:** React, Next.js, Redux Toolkit / Zustand, Tailwind CSS, Vite, WebSockets / SSE, Responsive Design, Web Performance
 - **Backend & APIs:** Node.js (Express / NestJS), Python (FastAPI / Django), Java (Spring Boot), RESTful APIs, GraphQL, gRPC, JWT / OAuth2, Microservices
@@ -44,5 +44,5 @@
 </details>
 
 <p align="center">
-  <img src="./assets/05-footer-comms.svg" alt="GTA V Los Santos Footer Banner" width="100%" />
+  <img src="./assets/05-footer-comms.svg" alt="One Piece Straw Hat Footer Banner" width="100%" />
 </p>

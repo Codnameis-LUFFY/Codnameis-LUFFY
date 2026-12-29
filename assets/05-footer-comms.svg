@@ -1,70 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 136" width="1200" height="136" role="img" aria-label="GTA V Los Santos Footer Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 136" width="1200" height="136" role="img" aria-label="One Piece Straw Hat Footer Banner">
   
   <defs>
     <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090c10"/>
-      <stop offset="55%" stop-color="#11161f"/>
-      <stop offset="100%" stop-color="#18202c"/>
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="52%" stop-color="#0e1d33"/>
+      <stop offset="100%" stop-color="#172844"/>
     </linearGradient>
     <linearGradient id="footer-sky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#090d14"/>
-      <stop offset="48%" stop-color="#162133"/>
-      <stop offset="82%" stop-color="#2c3545"/>
-      <stop offset="100%" stop-color="#3f3a34"/>
+      <stop offset="0%" stop-color="#060e1a"/>
+      <stop offset="48%" stop-color="#11223d"/>
+      <stop offset="80%" stop-color="#223456"/>
+      <stop offset="100%" stop-color="#3b2638"/>
     </linearGradient>
-    <linearGradient id="footer-v-green" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8be374"/>
-      <stop offset="50%" stop-color="#56b449"/>
-      <stop offset="100%" stop-color="#2d7a2b"/>
+    <linearGradient id="footer-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe66d"/>
+      <stop offset="52%" stop-color="#f5c451"/>
+      <stop offset="100%" stop-color="#e08e26"/>
     </linearGradient>
-    <linearGradient id="footer-heist-gold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f5c451"/>
-      <stop offset="50%" stop-color="#ffe082"/>
-      <stop offset="100%" stop-color="#f59e0b"/>
+    <linearGradient id="footer-crimson-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e63946"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#2ec4b6"/>
     </linearGradient>
-    <linearGradient id="footer-hud-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#56b449"/>
-      <stop offset="50%" stop-color="#5eb5f7"/>
-      <stop offset="100%" stop-color="#f5c451"/>
+    <linearGradient id="footer-parchment" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7e7c4"/>
+      <stop offset="100%" stop-color="#e4c993"/>
     </linearGradient>
     <linearGradient id="footer-card" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0e131a" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#151c26" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#0a1628" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#122139" stop-opacity="0.95"/>
     </linearGradient>
-    <linearGradient id="footer-bar-green" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3f9a37"/>
-      <stop offset="100%" stop-color="#7ce06e"/>
-    </linearGradient>
-    <linearGradient id="footer-bar-blue" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2b82c9"/>
-      <stop offset="100%" stop-color="#6cc4ff"/>
-    </linearGradient>
-    <linearGradient id="footer-bar-orange" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d97706"/>
-      <stop offset="100%" stop-color="#fbbf24"/>
+    <linearGradient id="footer-bar-red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c81d25"/>
+      <stop offset="100%" stop-color="#ff5a5f"/>
     </linearGradient>
     <linearGradient id="footer-bar-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0891b2"/>
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
     <linearGradient id="footer-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ca8a04"/>
-      <stop offset="100%" stop-color="#fde047"/>
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#ffe066"/>
     </linearGradient>
-    <linearGradient id="footer-bar-red" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#dc2626"/>
-      <stop offset="100%" stop-color="#f87171"/>
+    <linearGradient id="footer-bar-purple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7e22ce"/>
+      <stop offset="100%" stop-color="#c084fc"/>
     </linearGradient>
-    <pattern id="footer-grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    <linearGradient id="footer-bar-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <pattern id="footer-grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
     <filter id="footer-hard-shadow" x="-10%" y="-10%" width="125%" height="125%">
-      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#040608" flood-opacity="0.98"/>
+      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#040811" flood-opacity="0.98"/>
     </filter>
   </defs>
-  <rect x="8" y="8" width="1184" height="120" rx="14" fill="url(#footer-bg)" stroke="url(#footer-hud-line)" stroke-width="2"/>
-  <rect x="8" y="8" width="1184" height="120" rx="14" fill="url(#footer-grid)"/>
-  <line x1="28" y1="24" x2="1172" y2="24" stroke="url(#footer-hud-line)" stroke-width="1.5" stroke-opacity="0.7"/>
-  <text x="600" y="64" text-anchor="middle" font-family="Impact, 'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="26" letter-spacing="1.5" fill="#f8fafc">"AS LONG AS I LIVE, THERE ARE INFINITE CHANCES."</text>
-  <text x="600" y="96" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="13" letter-spacing="2" fill="#7ce06e">~ MONKEY D. LUFFY   <tspan fill="#f5c451">//</tspan>   CODNAMEIS-LUFFY · GTA V LOS SANTOS EDITION</text>
+  <rect x="8" y="8" width="1184" height="120" rx="16" fill="url(#footer-bg)" stroke="url(#footer-crimson-gold)" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="120" rx="16" fill="url(#footer-grid)"/>
+  <line x1="28" y1="24" x2="1172" y2="24" stroke="url(#footer-crimson-gold)" stroke-width="1.6" stroke-opacity="0.72"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Impact, 'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="26" letter-spacing="1.5" fill="url(#footer-gold)">"AS LONG AS I LIVE, THERE ARE INFINITE CHANCES."</text>
+  <text x="600" y="96" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="700" font-size="13" letter-spacing="2" fill="#38bdf8">~ MONKEY D. LUFFY   <tspan fill="#e63946">//</tspan>   CODNAMEIS-LUFFY · STRAW HAT DEV EDITION</text>
 </svg>
