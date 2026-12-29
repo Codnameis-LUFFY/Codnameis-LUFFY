@@ -2,15 +2,15 @@
   
   <defs>
     <linearGradient id="skills-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07111e"/>
-      <stop offset="52%" stop-color="#0e1d33"/>
-      <stop offset="100%" stop-color="#172844"/>
+      <stop offset="0%" stop-color="#06080c"/>
+      <stop offset="55%" stop-color="#0c1017"/>
+      <stop offset="100%" stop-color="#121822"/>
     </linearGradient>
     <linearGradient id="skills-sky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#060e1a"/>
-      <stop offset="48%" stop-color="#11223d"/>
-      <stop offset="80%" stop-color="#223456"/>
-      <stop offset="100%" stop-color="#3b2638"/>
+      <stop offset="0%" stop-color="#05070b"/>
+      <stop offset="50%" stop-color="#0c111a"/>
+      <stop offset="82%" stop-color="#151d29"/>
+      <stop offset="100%" stop-color="#1f1b24"/>
     </linearGradient>
     <linearGradient id="skills-gold" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffe66d"/>
@@ -27,8 +27,8 @@
       <stop offset="100%" stop-color="#e4c993"/>
     </linearGradient>
     <linearGradient id="skills-card" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a1628" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#122139" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#0a0e14" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#101620" stop-opacity="0.96"/>
     </linearGradient>
     <linearGradient id="skills-bar-red" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#c81d25"/>
@@ -51,17 +51,17 @@
       <stop offset="100%" stop-color="#4ade80"/>
     </linearGradient>
     <pattern id="skills-grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#94a3b8" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
     <filter id="skills-hard-shadow" x="-10%" y="-10%" width="125%" height="125%">
-      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#040811" flood-opacity="0.98"/>
+      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#030508" flood-opacity="0.98"/>
     </filter>
   </defs>
   <rect x="8" y="8" width="1184" height="750" rx="16" fill="url(#skills-bg)" stroke="url(#skills-crimson-gold)" stroke-width="2"/>
   <rect x="8" y="8" width="1184" height="750" rx="16" fill="url(#skills-grid)"/>
 
   <g transform="translate(30, 26)">
-    <rect x="0" y="0" width="1140" height="46" rx="8" fill="#07111e" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="1140" height="46" rx="8" fill="#080b10" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
     <rect x="12" y="10" width="84" height="26" rx="5" fill="#38bdf8"/>
     <text x="54" y="27.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="800" font-size="12" fill="#07111e">[HAKI]</text>
     <text x="110" y="30" font-family="Impact, 'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="24" letter-spacing="1.4" fill="url(#skills-gold)">DEVIL FRUITS &amp; HAKI  <tspan fill="#e63946">//</tspan>  3-YEAR B.TECH SDE ARSENAL</text>
@@ -79,28 +79,28 @@
   <text x="50" y="141" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="0.8" fill="#ffffff">LANGUAGES &amp; CORE SYNTAX</text>
   <line x1="50" y1="151" x2="566" y2="151" stroke="#ff5a5f" stroke-opacity="0.28" stroke-width="1"/>
   
-    <rect x="50" y="162" width="59" height="28" rx="6" fill="#060f1d" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="50" y="162" width="59" height="28" rx="6" fill="#070a10" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="50" y="162" width="4" height="28" rx="2" fill="#ff5a5f"/>
     <text x="81.5" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Java</text>
-    <rect x="119" y="162" width="75" height="28" rx="6" fill="#060f1d" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="119" y="162" width="75" height="28" rx="6" fill="#070a10" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="119" y="162" width="4" height="28" rx="2" fill="#ff5a5f"/>
     <text x="158.5" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Python</text>
-    <rect x="204" y="162" width="108" height="28" rx="6" fill="#060f1d" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="204" y="162" width="108" height="28" rx="6" fill="#070a10" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="204" y="162" width="4" height="28" rx="2" fill="#ff5a5f"/>
     <text x="260.0" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">TypeScript</text>
-    <rect x="322" y="162" width="165" height="28" rx="6" fill="#060f1d" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="322" y="162" width="165" height="28" rx="6" fill="#070a10" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="322" y="162" width="4" height="28" rx="2" fill="#ff5a5f"/>
     <text x="406.5" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">JavaScript (ES6+)</text>
-    <rect x="497" y="162" width="51" height="28" rx="6" fill="#060f1d" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="497" y="162" width="51" height="28" rx="6" fill="#070a10" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="497" y="162" width="4" height="28" rx="2" fill="#ff5a5f"/>
     <text x="524.5" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">SQL</text>
-    <rect x="50" y="200" width="83" height="28" rx="6" fill="#060f1d" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="50" y="200" width="83" height="28" rx="6" fill="#070a10" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="50" y="200" width="4" height="28" rx="2" fill="#ff5a5f"/>
     <text x="93.5" y="218.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">C / C++</text>
-    <rect x="143" y="200" width="67" height="28" rx="6" fill="#060f1d" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="143" y="200" width="67" height="28" rx="6" fill="#070a10" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="143" y="200" width="4" height="28" rx="2" fill="#ff5a5f"/>
     <text x="178.5" y="218.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">HTML5</text>
-    <rect x="220" y="200" width="59" height="28" rx="6" fill="#060f1d" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="220" y="200" width="59" height="28" rx="6" fill="#070a10" stroke="#ff5a5f" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="220" y="200" width="4" height="28" rx="2" fill="#ff5a5f"/>
     <text x="251.5" y="218.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">CSS3</text>
   <rect x="614" y="94" width="556" height="200" rx="10" fill="url(#skills-card)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.4"/>
@@ -113,28 +113,28 @@
   <text x="634" y="141" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="0.8" fill="#ffffff">FRONTEND &amp; INTERACTIVE UI</text>
   <line x1="634" y1="151" x2="1150" y2="151" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1"/>
   
-    <rect x="634" y="162" width="67" height="28" rx="6" fill="#060f1d" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="634" y="162" width="67" height="28" rx="6" fill="#070a10" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="634" y="162" width="4" height="28" rx="2" fill="#38bdf8"/>
     <text x="669.5" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">React</text>
-    <rect x="711" y="162" width="83" height="28" rx="6" fill="#060f1d" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="711" y="162" width="83" height="28" rx="6" fill="#070a10" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="711" y="162" width="4" height="28" rx="2" fill="#38bdf8"/>
     <text x="754.5" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Next.js</text>
-    <rect x="804" y="162" width="149" height="28" rx="6" fill="#060f1d" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="804" y="162" width="149" height="28" rx="6" fill="#070a10" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="804" y="162" width="4" height="28" rx="2" fill="#38bdf8"/>
     <text x="880.5" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Redux / Zustand</text>
-    <rect x="963" y="162" width="124" height="28" rx="6" fill="#060f1d" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="963" y="162" width="124" height="28" rx="6" fill="#070a10" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="963" y="162" width="4" height="28" rx="2" fill="#38bdf8"/>
     <text x="1027.0" y="180.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Tailwind CSS</text>
-    <rect x="634" y="200" width="59" height="28" rx="6" fill="#060f1d" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="634" y="200" width="59" height="28" rx="6" fill="#070a10" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="634" y="200" width="4" height="28" rx="2" fill="#38bdf8"/>
     <text x="665.5" y="218.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Vite</text>
-    <rect x="703" y="200" width="157" height="28" rx="6" fill="#060f1d" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="703" y="200" width="157" height="28" rx="6" fill="#070a10" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="703" y="200" width="4" height="28" rx="2" fill="#38bdf8"/>
     <text x="783.5" y="218.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">WebSockets / SSE</text>
-    <rect x="870" y="200" width="133" height="28" rx="6" fill="#060f1d" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="870" y="200" width="133" height="28" rx="6" fill="#070a10" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="870" y="200" width="4" height="28" rx="2" fill="#38bdf8"/>
     <text x="938.5" y="218.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Responsive UI</text>
-    <rect x="1013" y="200" width="116" height="28" rx="6" fill="#060f1d" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="1013" y="200" width="116" height="28" rx="6" fill="#070a10" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="1013" y="200" width="4" height="28" rx="2" fill="#38bdf8"/>
     <text x="1073.0" y="218.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Performance</text>
   <rect x="30" y="316" width="556" height="200" rx="10" fill="url(#skills-card)" stroke="#ffd166" stroke-opacity="0.45" stroke-width="1.4"/>
@@ -147,28 +147,28 @@
   <text x="50" y="363" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="0.8" fill="#ffffff">BACKEND &amp; DISTRIBUTED APIS</text>
   <line x1="50" y1="373" x2="566" y2="373" stroke="#ffd166" stroke-opacity="0.28" stroke-width="1"/>
   
-    <rect x="50" y="384" width="83" height="28" rx="6" fill="#060f1d" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="50" y="384" width="83" height="28" rx="6" fill="#070a10" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="50" y="384" width="4" height="28" rx="2" fill="#ffd166"/>
     <text x="93.5" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Node.js</text>
-    <rect x="143" y="384" width="157" height="28" rx="6" fill="#060f1d" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="143" y="384" width="157" height="28" rx="6" fill="#070a10" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="143" y="384" width="4" height="28" rx="2" fill="#ffd166"/>
     <text x="223.5" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Express / NestJS</text>
-    <rect x="310" y="384" width="83" height="28" rx="6" fill="#060f1d" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="310" y="384" width="83" height="28" rx="6" fill="#070a10" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="310" y="384" width="4" height="28" rx="2" fill="#ffd166"/>
     <text x="353.5" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">FastAPI</text>
-    <rect x="403" y="384" width="116" height="28" rx="6" fill="#060f1d" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="403" y="384" width="116" height="28" rx="6" fill="#070a10" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="403" y="384" width="4" height="28" rx="2" fill="#ffd166"/>
     <text x="463.0" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Spring Boot</text>
-    <rect x="50" y="422" width="100" height="28" rx="6" fill="#060f1d" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="50" y="422" width="100" height="28" rx="6" fill="#070a10" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="50" y="422" width="4" height="28" rx="2" fill="#ffd166"/>
     <text x="102.0" y="440.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">REST APIs</text>
-    <rect x="160" y="422" width="141" height="28" rx="6" fill="#060f1d" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="160" y="422" width="141" height="28" rx="6" fill="#070a10" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="160" y="422" width="4" height="28" rx="2" fill="#ffd166"/>
     <text x="232.5" y="440.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">GraphQL / gRPC</text>
-    <rect x="311" y="422" width="124" height="28" rx="6" fill="#060f1d" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="311" y="422" width="124" height="28" rx="6" fill="#070a10" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="311" y="422" width="4" height="28" rx="2" fill="#ffd166"/>
     <text x="375.0" y="440.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">JWT &amp; OAuth2</text>
-    <rect x="50" y="460" width="133" height="28" rx="6" fill="#060f1d" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="50" y="460" width="133" height="28" rx="6" fill="#070a10" stroke="#ffd166" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="50" y="460" width="4" height="28" rx="2" fill="#ffd166"/>
     <text x="118.5" y="478.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Microservices</text>
   <rect x="614" y="316" width="556" height="200" rx="10" fill="url(#skills-card)" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.4"/>
@@ -181,28 +181,28 @@
   <text x="634" y="363" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="0.8" fill="#ffffff">DATABASES, CACHING &amp; ORMS</text>
   <line x1="634" y1="373" x2="1150" y2="373" stroke="#c084fc" stroke-opacity="0.28" stroke-width="1"/>
   
-    <rect x="634" y="384" width="108" height="28" rx="6" fill="#060f1d" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="634" y="384" width="108" height="28" rx="6" fill="#070a10" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="634" y="384" width="4" height="28" rx="2" fill="#c084fc"/>
     <text x="690.0" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">PostgreSQL</text>
-    <rect x="752" y="384" width="67" height="28" rx="6" fill="#060f1d" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="752" y="384" width="67" height="28" rx="6" fill="#070a10" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="752" y="384" width="4" height="28" rx="2" fill="#c084fc"/>
     <text x="787.5" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">MySQL</text>
-    <rect x="829" y="384" width="83" height="28" rx="6" fill="#060f1d" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="829" y="384" width="83" height="28" rx="6" fill="#070a10" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="829" y="384" width="4" height="28" rx="2" fill="#c084fc"/>
     <text x="872.5" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">MongoDB</text>
-    <rect x="922" y="384" width="67" height="28" rx="6" fill="#060f1d" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="922" y="384" width="67" height="28" rx="6" fill="#070a10" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="922" y="384" width="4" height="28" rx="2" fill="#c084fc"/>
     <text x="957.5" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Redis</text>
-    <rect x="999" y="384" width="124" height="28" rx="6" fill="#060f1d" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="999" y="384" width="124" height="28" rx="6" fill="#070a10" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="999" y="384" width="4" height="28" rx="2" fill="#c084fc"/>
     <text x="1063.0" y="402.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Query Tuning</text>
-    <rect x="634" y="422" width="92" height="28" rx="6" fill="#060f1d" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="634" y="422" width="92" height="28" rx="6" fill="#070a10" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="634" y="422" width="4" height="28" rx="2" fill="#c084fc"/>
     <text x="682.0" y="440.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Indexing</text>
-    <rect x="736" y="422" width="182" height="28" rx="6" fill="#060f1d" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="736" y="422" width="182" height="28" rx="6" fill="#070a10" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="736" y="422" width="4" height="28" rx="2" fill="#c084fc"/>
     <text x="829.0" y="440.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Prisma / SQLAlchemy</text>
-    <rect x="928" y="422" width="124" height="28" rx="6" fill="#060f1d" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="928" y="422" width="124" height="28" rx="6" fill="#070a10" stroke="#c084fc" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="928" y="422" width="4" height="28" rx="2" fill="#c084fc"/>
     <text x="992.0" y="440.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">ACID &amp; Locks</text>
   <rect x="30" y="538" width="556" height="200" rx="10" fill="url(#skills-card)" stroke="#4ade80" stroke-opacity="0.45" stroke-width="1.4"/>
@@ -215,28 +215,28 @@
   <text x="50" y="585" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="0.8" fill="#ffffff">CLOUD, CONTAINERS &amp; DEVOPS</text>
   <line x1="50" y1="595" x2="566" y2="595" stroke="#4ade80" stroke-opacity="0.28" stroke-width="1"/>
   
-    <rect x="50" y="606" width="215" height="28" rx="6" fill="#060f1d" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="50" y="606" width="215" height="28" rx="6" fill="#070a10" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="50" y="606" width="4" height="28" rx="2" fill="#4ade80"/>
     <text x="159.5" y="624.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">AWS (EC2/S3/RDS/Lambda)</text>
-    <rect x="275" y="606" width="75" height="28" rx="6" fill="#060f1d" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="275" y="606" width="75" height="28" rx="6" fill="#070a10" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="275" y="606" width="4" height="28" rx="2" fill="#4ade80"/>
     <text x="314.5" y="624.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Docker</text>
-    <rect x="360" y="606" width="108" height="28" rx="6" fill="#060f1d" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="360" y="606" width="108" height="28" rx="6" fill="#070a10" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="360" y="606" width="4" height="28" rx="2" fill="#4ade80"/>
     <text x="416.0" y="624.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Kubernetes</text>
-    <rect x="50" y="644" width="141" height="28" rx="6" fill="#060f1d" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="50" y="644" width="141" height="28" rx="6" fill="#070a10" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="50" y="644" width="4" height="28" rx="2" fill="#4ade80"/>
     <text x="122.5" y="662.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">GitHub Actions</text>
-    <rect x="201" y="644" width="141" height="28" rx="6" fill="#060f1d" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="201" y="644" width="141" height="28" rx="6" fill="#070a10" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="201" y="644" width="4" height="28" rx="2" fill="#4ade80"/>
     <text x="273.5" y="662.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Kafka / Queues</text>
-    <rect x="352" y="644" width="67" height="28" rx="6" fill="#060f1d" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="352" y="644" width="67" height="28" rx="6" fill="#070a10" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="352" y="644" width="4" height="28" rx="2" fill="#4ade80"/>
     <text x="387.5" y="662.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Nginx</text>
-    <rect x="429" y="644" width="124" height="28" rx="6" fill="#060f1d" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="429" y="644" width="124" height="28" rx="6" fill="#070a10" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="429" y="644" width="4" height="28" rx="2" fill="#4ade80"/>
     <text x="493.0" y="662.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Linux / Bash</text>
-    <rect x="50" y="682" width="124" height="28" rx="6" fill="#060f1d" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="50" y="682" width="124" height="28" rx="6" fill="#070a10" stroke="#4ade80" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="50" y="682" width="4" height="28" rx="2" fill="#4ade80"/>
     <text x="114.0" y="700.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Git &amp; GitHub</text>
   <rect x="614" y="538" width="556" height="200" rx="10" fill="url(#skills-card)" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1.4"/>
@@ -249,28 +249,28 @@
   <text x="634" y="585" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="0.8" fill="#ffffff">CS FUNDAMENTALS &amp; TESTING</text>
   <line x1="634" y1="595" x2="1150" y2="595" stroke="#fb923c" stroke-opacity="0.28" stroke-width="1"/>
   
-    <rect x="634" y="606" width="51" height="28" rx="6" fill="#060f1d" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="634" y="606" width="51" height="28" rx="6" fill="#070a10" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="634" y="606" width="4" height="28" rx="2" fill="#fb923c"/>
     <text x="661.5" y="624.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">DSA</text>
-    <rect x="695" y="606" width="215" height="28" rx="6" fill="#060f1d" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="695" y="606" width="215" height="28" rx="6" fill="#070a10" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="695" y="606" width="4" height="28" rx="2" fill="#fb923c"/>
     <text x="804.5" y="624.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">System Design (HLD/LLD)</text>
-    <rect x="920" y="606" width="141" height="28" rx="6" fill="#060f1d" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="920" y="606" width="141" height="28" rx="6" fill="#070a10" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="920" y="606" width="4" height="28" rx="2" fill="#fb923c"/>
     <text x="992.5" y="624.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">OOP &amp; Patterns</text>
-    <rect x="634" y="644" width="100" height="28" rx="6" fill="#060f1d" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="634" y="644" width="100" height="28" rx="6" fill="#070a10" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="634" y="644" width="4" height="28" rx="2" fill="#fb923c"/>
     <text x="686.0" y="662.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">OS &amp; DBMS</text>
-    <rect x="744" y="644" width="165" height="28" rx="6" fill="#060f1d" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="744" y="644" width="165" height="28" rx="6" fill="#070a10" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="744" y="644" width="4" height="28" rx="2" fill="#fb923c"/>
     <text x="828.5" y="662.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Computer Networks</text>
-    <rect x="919" y="644" width="198" height="28" rx="6" fill="#060f1d" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="919" y="644" width="198" height="28" rx="6" fill="#070a10" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="919" y="644" width="4" height="28" rx="2" fill="#fb923c"/>
     <text x="1020.0" y="662.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Jest / Pytest / JUnit</text>
-    <rect x="634" y="682" width="133" height="28" rx="6" fill="#060f1d" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="634" y="682" width="133" height="28" rx="6" fill="#070a10" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="634" y="682" width="4" height="28" rx="2" fill="#fb923c"/>
     <text x="702.5" y="700.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Agile &amp; Scrum</text>
-    <rect x="777" y="682" width="133" height="28" rx="6" fill="#060f1d" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="777" y="682" width="133" height="28" rx="6" fill="#070a10" stroke="#fb923c" stroke-opacity="0.75" stroke-width="1.2"/>
     <rect x="777" y="682" width="4" height="28" rx="2" fill="#fb923c"/>
     <text x="845.5" y="700.5" text-anchor="middle" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Liberation Mono', monospace" font-weight="600" font-size="12.5" fill="#f8fafc">Observability</text>
 </svg>

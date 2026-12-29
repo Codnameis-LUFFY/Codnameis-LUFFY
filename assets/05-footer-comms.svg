@@ -2,15 +2,15 @@
   
   <defs>
     <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07111e"/>
-      <stop offset="52%" stop-color="#0e1d33"/>
-      <stop offset="100%" stop-color="#172844"/>
+      <stop offset="0%" stop-color="#06080c"/>
+      <stop offset="55%" stop-color="#0c1017"/>
+      <stop offset="100%" stop-color="#121822"/>
     </linearGradient>
     <linearGradient id="footer-sky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#060e1a"/>
-      <stop offset="48%" stop-color="#11223d"/>
-      <stop offset="80%" stop-color="#223456"/>
-      <stop offset="100%" stop-color="#3b2638"/>
+      <stop offset="0%" stop-color="#05070b"/>
+      <stop offset="50%" stop-color="#0c111a"/>
+      <stop offset="82%" stop-color="#151d29"/>
+      <stop offset="100%" stop-color="#1f1b24"/>
     </linearGradient>
     <linearGradient id="footer-gold" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffe66d"/>
@@ -27,8 +27,8 @@
       <stop offset="100%" stop-color="#e4c993"/>
     </linearGradient>
     <linearGradient id="footer-card" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a1628" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#122139" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#0a0e14" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#101620" stop-opacity="0.96"/>
     </linearGradient>
     <linearGradient id="footer-bar-red" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#c81d25"/>
@@ -51,10 +51,10 @@
       <stop offset="100%" stop-color="#4ade80"/>
     </linearGradient>
     <pattern id="footer-grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#94a3b8" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
     <filter id="footer-hard-shadow" x="-10%" y="-10%" width="125%" height="125%">
-      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#040811" flood-opacity="0.98"/>
+      <feDropShadow dx="4" dy="4" stdDeviation="0" flood-color="#030508" flood-opacity="0.98"/>
     </filter>
   </defs>
   <rect x="8" y="8" width="1184" height="120" rx="16" fill="url(#footer-bg)" stroke="url(#footer-crimson-gold)" stroke-width="2"/>
